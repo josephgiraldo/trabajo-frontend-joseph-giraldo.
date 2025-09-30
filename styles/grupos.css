@@ -1,0 +1,161 @@
+/*  Layout General  */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/*  Sidebar  */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #004080, #0066cc);
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 12px 0;
+}
+
+.sidebar ul li a {
+  color: #e0e0e0;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 8px;
+  display: block;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.sidebar ul li a.active {
+  color: #fff;
+  font-weight: bold;
+  background: none;
+}
+
+/*  Contenido Principal  */
+.content {
+  flex: 1;
+  padding: 30px;
+  background: #f4f6f9;
+}
+
+/*  Encabezado  */
+.Header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #004080;
+}
+
+#nuevogrupo {
+  background: #004080;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+#nuevogrupo:hover {
+  background: #0066cc;
+}
+
+/*  Tarjetas  */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #004080;
+}
+
+/*  Formularios  */
+.form-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 5px rgba(0, 102, 204, 0.2);
+}
+
+/*  Botones  */
+.btn-primary {
+  background: #0066cc;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #004080;
+}
+
+.btn-outline-secondary {
+  border-radius: 8px;
+}
+
+/*  Tabla  */
+.table thead {
+  background: #e9f1fa;
+  color: #004080;
+  font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+  background: #f1f7ff;
+  cursor: pointer;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+/* Footer tabla  */
+.table + .mt-2 {
+  color: #555;
+}

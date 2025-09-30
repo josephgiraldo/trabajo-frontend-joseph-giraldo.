@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Académico</title>
+  <link rel="stylesheet" href="../styles/informes.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+ <div class="layout">
+   
+      <aside class="sidebar">
+        <h2 class="logo">
+          quippux <span class="material-symbols-outlined">school</span>
+        </h2>
+        <ul>
+          <li><a href="./index.html">Sistema académico</a></li>
+          <li><a href="./estudiantes.html">Estudiantes</a></li>
+          <li><a href="./grupos.html">Grupos</a></li>
+          <li><a href="./materias.html">Materias</a></li>
+          <li><a href="./informes.html">Informes</a></li>
+        </ul>
+      </aside>
+
+
+    <!-- Contenido principal -->
+    <main class="content">
+
+      <!-- Encabezado -->
+      <div class="container mt-4 Header d-flex justify-content-between">
+        <h1>Centro de informes</h1>
+        <button class="btn btn-primary" id="nuevogrupo">
+          <span>Ver informes</span>
+        </button>
+      </div>
+
+      <!-- Tarjetas estadísticas -->
+      <section class="stats-overview mt-4">
+        <div class="stats-grid">
+          <div class="stat-card primary">
+            <div class="stat-content">
+              <div class="stat-number" id="totalStudents">0</div>
+              <div class="stat-label">Total Estudiantes</div>
+            </div>
+          </div>
+          <div class="stat-card success">
+            <div class="stat-content">
+              <div class="stat-number" id="totalGroups">0</div>
+              <div class="stat-label">Grupos Activos</div>
+            </div>
+          </div>
+          <div class="stat-card warning">
+            <div class="stat-content">
+              <div class="stat-number" id="totalSubjects">0</div>
+              <div class="stat-label">Materias</div>
+            </div>
+          </div>
+          <div class="stat-card informacion">
+            <div class="stat-content">
+              <div class="stat-number" id="totalTeachers">0</div>
+              <div class="stat-label">Profesores</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filtros -->
+      <div class="container mt-4">
+        <div class="card">
+          <div class="card-body">
+            <form class="row g-3 align-items-end">
+
+              <!-- Tipo de informe -->
+              <div class="col-md-3">
+                <label for="informe" class="form-label fw-bold">Tipo de informe</label>
+                <select class="form-select" id="informe">
+                  <option selected value="">Todos</option>
+                  <option value="estudiantes">Estudiantes</option>
+                  <option value="grupos">Grupos</option>
+                  <option value="materias">Materias</option>
+                  <option value="resumen">Resumen general</option>
+                </select>
+              </div>
+
+              <!-- Filtrar por cargo -->
+              <div class="col-md-3">
+                <label for="grado" class="form-label fw-bold">Filtrar por cargo</label>
+                <select class="form-select" id="grado">
+                  <option selected value="">Todos</option>
+                  <option value="6">6º</option>
+                  <option value="7">7º</option>
+                  <option value="8">8º</option>
+                  <option value="9">9º</option>
+                  <option value="10">10º</option>
+                  <option value="11">11º</option>
+                </select>
+              </div>
+
+              <!-- Filtrar por grupo -->
+              <div class="col-md-3">
+                <label for="grupo" class="form-label fw-bold">Filtrar por grupo</label>
+                <select class="form-select" id="grupo">
+                  <option selected value="">Todos</option>
+                  <option value="a">A</option>
+                  <option value="b">B</option>
+                  <option value="c">C</option>
+                </select>
+              </div>
+
+              <!-- Botón de acción -->
+              <div class="col-md-3 d-flex align-items-end">
+                <button type="button" class="btn btn-primary w-35" id="generateFilteredReport">
+                  Generar
+                </button>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+        <br>
+        <h2>Estadísticas rápidas</h2>
+        <div class="stats-grid">
+
+          <div class="form-floating">
+            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+              style="height: 100px"></textarea>
+            <label for="floatingTextarea2">estudiantes por grado
+              <div class="stat-icon">📚</div>
+            </label>
+
+          </div>
+          <div class="form-floating">
+            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+              style="height: 100px"></textarea>
+            <label for="floatingTextarea2">materias por areas
+              <div class="stat-icon">📚</div>
+            </label>
+          </div>
+        </div>
+        <br>
+        <br>
+        <div class="card">
+          <div class="card-body">
+            <div class="info">
+              Informes detallados
+              <div class="stat-icon">📊</div>
+            </div>
+
+            <!-- Contenedor de botones -->
+            <div class="botones-derecha">
+              <button type="button" class="btn btn-primary">imprimir</button>
+              <button type="button" class="btn btn-secondary">pdf</button>
+              <button type="button" class="btn btn-success">exel</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+
+</html>
